@@ -1,0 +1,11 @@
+train/
+valid/
+test/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+.git_old_with_dataset/
